@@ -1,9 +1,20 @@
 Projeto de sistema de gerenciamento de tarefas do dia a dia para a aula de Programação Orientada a Objetos do curso Engenharia de Software - Univille Universidade.
 
-Sem nome ainda. 
+Gerenciador de tarefas INFINITY.
 
-Wiki em desenvolvimento.
+Requisitos Funcionais   
+Inserir tarefas  
+Excluir tarefas  
+Editar tarefas  
+Login
 
-Protótipos de tela em desenvolvimento
+Para rodar, apenas baixar o JAR e rodar localmente.
+Necessário banco de dados MySQL.
 
-Casos de uso em desenvolvimento.
+O banco deve seguir as configurações do arquivo connection.
+
+ ![](https://imgur.com/a/CxhX3Xu)
+
+
+
+
