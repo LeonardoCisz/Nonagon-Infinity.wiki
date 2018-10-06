@@ -13,7 +13,27 @@ Necessário banco de dados MySQL.
 
 O banco deve seguir as configurações do arquivo connection.
 
- ![](https://imgur.com/a/CxhX3Xu)
+
+Protótipos de telas e funcionalidades : 
+
+Cadastro.  
+![](https://github.com/LeonardoCisz/Nonagon-Infinity/blob/master/images/cadastro.JPG)    
+
+Login    
+![](https://github.com/LeonardoCisz/Nonagon-Infinity/blob/master/images/login.JPG)  
+
+Validação Login.  
+![](https://github.com/LeonardoCisz/Nonagon-Infinity/blob/master/images/validation1.JPG)    
+
+
+Tarefas  
+![](https://github.com/LeonardoCisz/Nonagon-Infinity/blob/master/images/lista.JPG)  
+
+ Incluir  
+![](https://github.com/LeonardoCisz/Nonagon-Infinity/blob/master/images/incluir.JPG)  
+
+
+
 
 
 
